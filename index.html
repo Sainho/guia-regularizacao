@@ -208,7 +208,7 @@
       color: #94a3b8;
     }
 
-    /* Visual Mockup Card (Pure CSS - Zero External Image Risk) */
+    /* Visual Mockup Card */
     .doc-card {
       background: #ffffff;
       color: var(--ink);
@@ -330,7 +330,7 @@
       font-size: 1.02rem;
     }
 
-    /* Pain / Cost Grid */
+    /* Grids & Cards */
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -690,7 +690,7 @@
           </li>
         </ul>
 
-        <a href="#oferta" class="cta-btn">Quero o Guia + Checklists por R$ 47</a>
+        <a href="https://pay.kiwify.com.br/MUad3zE" target="_blank" rel="noopener noreferrer" class="cta-btn js-checkout-link">Quero o Guia + Checklists por R$ 47</a>
         <p class="cta-note">Pagamento único (Pix ou Cartão) • Acesso imediato pela Kiwify • Garantia de 7 dias</p>
       </div>
 
@@ -714,7 +714,7 @@
     </div>
   </section>
 
-  <!-- Problem / Cost of Inaction (Anchoring) -->
+  <!-- Problem / Cost of Inaction -->
   <section class="alt">
     <div class="container">
       <div class="section-header">
@@ -745,7 +745,7 @@
     </div>
   </section>
 
-  <!-- Solution / Deliverables (Features translated to Benefits) -->
+  <!-- Solution / Deliverables -->
   <section>
     <div class="container">
       <div class="section-header">
@@ -842,7 +842,7 @@
           <div class="price-sub">À vista no Pix ou parcelado no cartão na tela segura da Kiwify</div>
         </div>
 
-        <a href="#" class="cta-btn full js-checkout-link">Garantir Meu Guia + Checklists Agora</a>
+        <a href="https://pay.kiwify.com.br/MUad3zE" target="_blank" rel="noopener noreferrer" class="cta-btn full js-checkout-link">Garantir Meu Guia + Checklists Agora</a>
 
         <div class="guarantee-strip">
           <strong>Garantia Incondicional de 7 Dias:</strong> baixe, leia e confira os checklists. Se achar que o material não ajuda na organização do seu negócio, solicite o reembolso total direto na Kiwify dentro de 7 dias — sem burocracia.
@@ -903,7 +903,7 @@
       </div>
 
       <div style="text-align: center; margin-top: 34px;">
-        <a href="#" class="cta-btn js-checkout-link">Quero o Guia + Checklists por R$ 47</a>
+        <a href="https://pay.kiwify.com.br/MUad3zE" target="_blank" rel="noopener noreferrer" class="cta-btn js-checkout-link">Quero o Guia + Checklists por R$ 47</a>
       </div>
     </div>
   </section>
@@ -917,34 +917,20 @@
     </div>
   </footer>
 
-  <!-- =========================================================================
-       CONFIGURAÇÃO ÚNICA DO CHECKOUT (EDITE APENAS A LINHA ABAIXO)
-       Depois de criar o produto na Kiwify, cole seu link de checkout entre as aspas.
-       Todos os botões de compra da página serão atualizados automaticamente.
-       ========================================================================= -->
+  <!-- Repasse automático de parâmetros UTM para o checkout da Kiwify -->
   <script>
-    const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/SEU_LINK_AQUI";
-
     (function () {
-      const buttons = document.querySelectorAll(".js-checkout-link");
-      const currentParams = window.location.search;
-
-      buttons.forEach(function (btn) {
-        if (KIWIFY_CHECKOUT_URL && !KIWIFY_CHECKOUT_URL.includes("SEU_LINK_AQUI")) {
-          const separator = KIWIFY_CHECKOUT_URL.includes("?") ? "&" : "?";
-          btn.href = currentParams
-            ? KIWIFY_CHECKOUT_URL + separator + currentParams.slice(1)
-            : KIWIFY_CHECKOUT_URL;
-          btn.target = "_blank";
-          btn.rel = "noopener noreferrer";
-        } else {
-          btn.href = "#oferta";
-          btn.addEventListener("click", function (e) {
-            e.preventDefault();
-            const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/MUad3zE";
-          });
-        }
-      });
+      try {
+        const params = window.location.search;
+        if (!params) return;
+        document.querySelectorAll(".js-checkout-link").forEach(function (btn) {
+          const base = btn.getAttribute("href");
+          if (base && base.startsWith("https://")) {
+            const sep = base.includes("?") ? "&" : "?";
+            btn.setAttribute("href", base + sep + params.slice(1));
+          }
+        });
+      } catch (e) {}
     })();
   </script>
 </body>
