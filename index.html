@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia &amp; Checklist Prático de Regularização para Pequenos Negócios</title>
+  <meta name="description" content="Organize documentos, siga a ordem correta dos órgãos e evite multas e retrabalho ao regularizar seu pequeno negócio. Acesso imediato por R$ 47." />
+  <meta property="og:title" content="Guia &amp; Checklist Prático de Regularização para Pequenos Negócios" />
+  <meta property="og:description" content="O mapa passo a passo e os checklists prontos para organizar Viabilidade, Alvará, Vigilância Sanitária, Bombeiros e Licenças sem cair em armadilhas." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --navy: #0b132b;
+      --navy-soft: #1c2541;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-ink: #92400e;
+      --radius: 14px;
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .narrow {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Top Brand Bar */
+    .topbar {
+      background: var(--navy);
+      color: #e2e8f0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-wordmark {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f8fafc;
+    }
+
+    .brand-wordmark span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: #94a3b8;
+      text-transform: none;
+    }
+
+    .topbar-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #5eead4;
+      background: rgba(15, 118, 110, 0.22);
+      border: 1px solid rgba(94, 234, 212, 0.28);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #ffffff;
+      padding: 56px 0 72px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5eead4;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .hero-sub {
+      font-size: 1.06rem;
+      color: #cbd5e1;
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+
+    .hero-bullets {
+      list-style: none;
+      margin-bottom: 30px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .hero-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.96rem;
+      color: #e2e8f0;
+    }
+
+    .check-dot {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      border-radius: 50%;
+      background: rgba(94, 234, 212, 0.16);
+      color: #5eead4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 16px 28px;
+      border-radius: 10px;
+      box-shadow: 0 12px 24px -8px rgba(15, 118, 110, 0.55);
+      transition: background 0.18s ease, transform 0.15s ease;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn.full {
+      width: 100%;
+    }
+
+    .cta-note {
+      margin-top: 12px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+    }
+
+    /* Visual Mockup Card (Pure CSS - Zero External Image Risk) */
+    .doc-card {
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 24px 50px -16px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .doc-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .doc-card h2 {
+      font-size: 1.18rem;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .doc-card p.doc-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .doc-list {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      margin-bottom: 18px;
+    }
+
+    .doc-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #1e293b;
+    }
+
+    .doc-box {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .doc-footer {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .doc-footer strong {
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+
+    /* General Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    section.alt {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Pain / Cost Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .num-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .warn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border: 1px solid var(--warn-border);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+
+    /* Callout Transparency Box */
+    .transparency-box {
+      margin-top: 28px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      font-size: 0.95rem;
+      color: #134e4a;
+    }
+
+    .transparency-box strong {
+      color: #0f172a;
+    }
+
+    /* Comparison: For Whom */
+    .list-clean {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .list-clean li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      color: #334155;
+    }
+
+    .icon-ok {
+      color: var(--accent);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .icon-no {
+      color: #b91c1c;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Offer Box */
+    .offer-wrap {
+      background: linear-gradient(180deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 42px 32px;
+      max-width: 720px;
+      margin: 0 auto;
+      box-shadow: 0 24px 55px -20px rgba(11, 19, 43, 0.5);
+    }
+
+    .offer-head {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .offer-head h2 {
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      margin-bottom: 8px;
+    }
+
+    .offer-head p {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+
+    .offer-items {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 26px;
+    }
+
+    .offer-items ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .offer-items li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      color: #f1f5f9;
+    }
+
+    .price-box {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .price-label {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+    }
+
+    .price-value {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #ffffff;
+      margin: 6px 0;
+    }
+
+    .price-value small {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .price-sub {
+      font-size: 0.9rem;
+      color: #5eead4;
+      font-weight: 500;
+    }
+
+    .guarantee-strip {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      text-align: center;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    .guarantee-strip strong {
+      color: #ffffff;
+    }
+
+    /* Author Box */
+    .author-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .author-box h3 {
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .author-role {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .author-box p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    summary {
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 12px;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 36px 0;
+      font-size: 0.84rem;
+      text-align: center;
+    }
+
+    footer .footer-brand {
+      color: #f8fafc;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    footer p {
+      max-width: 680px;
+      margin: 0 auto 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 40px 0 54px;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+
+      .offer-wrap {
+        padding: 32px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-wordmark">
+        Leite Soares
+        <span>Consultoria, Solução e Legalização</span>
+      </div>
+      <div class="topbar-badge">Material Digital • Acesso Imediato</div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Guia Prático + Checklists Operacionais</span>
+        <h1>Regularize seu pequeno negócio na ordem certa — sem perder tempo com processos travados nem correr risco de multa.</h1>
+        <p class="hero-sub">
+          Saiba exatamente quais documentos separar, qual órgão acionar primeiro e o que verificar antes de alugar um ponto ou protocolar pedidos de alvará e licenças.
+        </p>
+
+        <ul class="hero-bullets">
+          <li>
+            <span class="check-dot">✓</span>
+            <span><strong>Ordem lógica completa:</strong> da consulta de viabilidade até Alvará, Vigilância Sanitária, Bombeiros e Licença Ambiental.</span>
+          </li>
+          <li>
+            <span class="check-dot">✓</span>
+            <span><strong>Checklists prontos para marcar:</strong> pare de descobrir documentos faltando só depois que o processo já travou.</span>
+          </li>
+          <li>
+            <span class="check-dot">✓</span>
+            <span><strong>Sem juridiquês e direto ao ponto:</strong> leitura rápida para aplicar hoje mesmo na rotina do seu negócio.</span>
+          </li>
+        </ul>
+
+        <a href="#oferta" class="cta-btn">Quero o Guia + Checklists por R$ 47</a>
+        <p class="cta-note">Pagamento único (Pix ou Cartão) • Acesso imediato pela Kiwify • Garantia de 7 dias</p>
+      </div>
+
+      <aside class="doc-card" aria-label="Resumo do material incluído">
+        <span class="doc-tag">O que você recebe na hora</span>
+        <h2>Guia &amp; Checklist Prático de Regularização para Pequenos Negócios</h2>
+        <p class="doc-meta">PDF completo para ler no celular/PC + Checklists prontos para imprimir</p>
+        <ul class="doc-list">
+          <li><span class="doc-box">✓</span> Mapa da Sequência Correta de Licenciamento</li>
+          <li><span class="doc-box">✓</span> Checklist de Viabilidade e Ponto Comercial</li>
+          <li><span class="doc-box">✓</span> Checklist do Alvará de Funcionamento</li>
+          <li><span class="doc-box">✓</span> Checklist da Vigilância Sanitária</li>
+          <li><span class="doc-box">✓</span> Checklist do Corpo de Bombeiros (AVCB/CLCB)</li>
+          <li><span class="doc-box">✓</span> Guia dos 7 Erros que Mais Travam Processos</li>
+        </ul>
+        <div class="doc-footer">
+          <span>Investimento único</span>
+          <strong>R$ 47,00</strong>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Problem / Cost of Inaction (Anchoring) -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">O custo real de começar sem mapa</p>
+        <h2>Na regularização, um único erro de ordem costuma custar muito mais do que o valor das taxas.</h2>
+        <p>A maioria dos pequenos empreendedores não trava por má-fé — trava porque ninguém explica a sequência prática antes de o dinheiro sair do bolso.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="warn-pill">Erro 1 • Ponto Comercial</span>
+          <h3>Assinar aluguel antes de checar a viabilidade</h3>
+          <p>Reformar a loja e descobrir depois que a prefeitura não libera aquela atividade naquele endereço gera prejuízo imediato e contratos impossíveis de cumprir.</p>
+        </article>
+
+        <article class="card">
+          <span class="warn-pill">Erro 2 • Retrabalho</span>
+          <h3>Protocolar pedidos com documentação incompleta</h3>
+          <p>Cada exigência pendente em prefeitura, vigilância sanitária ou bombeiros joga seu processo para o fim da fila e atrasa semanas da operação regular.</p>
+        </article>
+
+        <article class="card">
+          <span class="warn-pill">Erro 3 • Fiscalização</span>
+          <h3>Operar sem saber quais licenças valem para o seu CNAE</h3>
+          <p>Achar que "ter CNPJ aberto" basta para funcionar deixa o negócio exposto a notificações, multas administrativas e até interdição temporária.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution / Deliverables (Features translated to Benefits) -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Por dentro do material</p>
+        <h2>O que você vai dominar em menos de 1 hora de leitura</h2>
+        <p>Estruturado para você consultar como manual de mesa sempre que abrir uma unidade, mudar de endereço ou renovar licenças.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="num-pill">01</div>
+          <h3>Mapa da Sequência Correta (sem queimar etapas)</h3>
+          <p>Entenda qual etapa depende da outra — da conferência de endereço e CNAE até a emissão do alvará — para não pagar taxas fora de hora nem travar pedidos em cascata.</p>
+        </article>
+
+        <article class="card">
+          <div class="num-pill">02</div>
+          <h3>Checklists Prontos por Órgão Licenciador</h3>
+          <p>Listas objetivas para organizar a pasta completa de documentos antes de abrir protocolo no Alvará Municipal, Vigilância Sanitária, Corpo de Bombeiros e Licenciamento Ambiental.</p>
+        </article>
+
+        <article class="card">
+          <div class="num-pill">03</div>
+          <h3>Radar dos 7 Erros que Mais Geram Exigências</h3>
+          <p>Conheça as falhas silenciosas que fazem processos voltarem (divergência de metragem, documentação do imóvel irregular, vencimento de taxas e licenças) e como corrigir antes da vistoria.</p>
+        </article>
+
+        <article class="card">
+          <div class="num-pill">04</div>
+          <h3>Fronteira Clara: Você, Licenciamento e Contador</h3>
+          <p>Saiba exatamente o que você mesmo resolve, o que faz parte da regularização operacional de licenças e o que exige exclusivamente um contador habilitado — evitando cobranças duplicadas e perda de tempo.</p>
+        </article>
+      </div>
+
+      <div class="transparency-box">
+        <strong>Transparência importante:</strong> este material tem foco 100% prático na organização documental e no caminho das <strong>licenças operacionais</strong> (Viabilidade, Alvará, Vigilância, Bombeiros e Ambiental). Ele <strong>não substitui um contador</strong> para atos exclusivos da contabilidade (como registro na Junta Comercial, assinatura de DBE ou apuração fiscal), mas te prepara para conversar com clareza e evitar retrabalho em todas as etapas.
+      </div>
+    </div>
+  </section>
+
+  <!-- For Whom / Not For Whom -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Alinhamento real</p>
+        <h2>Este guia serve para o seu momento?</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>É ideal para você se:</h3>
+          <ul class="list-clean">
+            <li><span class="icon-ok">✓</span><span>Vai abrir um comércio, lanchonete, escritório, clínica ou prestadora de serviços e quer começar sem sustos.</span></li>
+            <li><span class="icon-ok">✓</span><span>Já está operando com CNPJ ativo, mas ainda tem pendências de alvará, vigilância sanitária ou bombeiros.</span></li>
+            <li><span class="icon-ok">✓</span><span>Quer organizar toda a documentação em pastas antes de protocolar pedidos ou contratar apoio técnico.</span></li>
+            <li><span class="icon-ok">✓</span><span>Prefere um material direto e aplicável no mesmo dia, em vez de dezenas de horas de aulas teóricas.</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Não é para você se:</h3>
+          <ul class="list-clean">
+            <li><span class="icon-no">✕</span><span>Busca "atalhos" ou jeitinhos para burlar exigências legais de fiscalização.</span></li>
+            <li><span class="icon-no">✕</span><span>Procura um curso técnico de contabilidade ou um passo a passo para substituir serviços privativos de contador.</span></li>
+            <li><span class="icon-no">✕</span><span>Espera que um PDF protocolo processos automaticamente nos órgãos públicos por você.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer Section -->
+  <section id="oferta">
+    <div class="container">
+      <div class="offer-wrap">
+        <div class="offer-head">
+          <span class="eyebrow">Acesso Vitalício • Sem Mensalidade</span>
+          <h2>Comece a organizar a regularização do seu negócio hoje</h2>
+          <p>Menos do que o custo de uma única taxa refeita por erro de documentação.</p>
+        </div>
+
+        <div class="offer-items">
+          <ul>
+            <li><span class="check-dot">✓</span><span><strong>Guia Prático de Regularização (PDF Completo)</strong> — ordem das etapas, órgãos e explicações sem juridiquês.</span></li>
+            <li><span class="check-dot">✓</span><span><strong>Pacote de Checklists Imprimíveis</strong> — Viabilidade, Alvará, Vigilância Sanitária, Bombeiros e Ambiental.</span></li>
+            <li><span class="check-dot">✓</span><span><strong>Radar dos 7 Erros que Travam Processos</strong> — lista de conferência pré-protocolo e pré-vistoria.</span></li>
+            <li><span class="check-dot">✓</span><span><strong>Entrega Automática na Kiwify</strong> — comprou no Pix ou Cartão, o acesso chega no seu e-mail na hora.</span></li>
+          </ul>
+        </div>
+
+        <div class="price-box">
+          <div class="price-label">Pagamento único</div>
+          <div class="price-value"><small>R$</small> 47<small>,00</small></div>
+          <div class="price-sub">À vista no Pix ou parcelado no cartão na tela segura da Kiwify</div>
+        </div>
+
+        <a href="#" class="cta-btn full js-checkout-link">Garantir Meu Guia + Checklists Agora</a>
+
+        <div class="guarantee-strip">
+          <strong>Garantia Incondicional de 7 Dias:</strong> baixe, leia e confira os checklists. Se achar que o material não ajuda na organização do seu negócio, solicite o reembolso total direto na Kiwify dentro de 7 dias — sem burocracia.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author / Editorial Authority -->
+  <section class="alt">
+    <div class="container">
+      <div class="author-box">
+        <h3>Quem preparou este material</h3>
+        <div class="author-role">Leite Soares Consultoria, Solução e Legalização</div>
+        <p>
+          Elaborado a partir da prática real de acompanhamento de processos de viabilidade, alvarás municipais, licenças sanitárias, regularização junto ao Corpo de Bombeiros e licenciamento ambiental para pequenos e médios negócios.
+        </p>
+        <p>
+          Todo o conteúdo foi condensado em linguagem direta para traduzir exigências burocráticas em passos organizados que qualquer empreendedor consegue entender e conferir.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Dúvidas frequentes</p>
+        <h2>Respostas rápidas antes de garantir o seu</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>O guia serve para qualquer cidade do Brasil?</summary>
+          <p>Sim. A lógica de etapas (consulta de viabilidade, inscrição, alvará municipal, vigilância sanitária, bombeiros e ambiental) segue a estrutura nacional integrada pela REDESIM. Como cada prefeitura ou estado pode ter formulários e taxas próprias, o guia ensina também exatamente o que confirmar no portal do seu município antes de protocolar.</p>
+        </details>
+
+        <details>
+          <summary>Esse material substitui um contador?</summary>
+          <p>Não. Atos como registro na Junta Comercial, assinatura de DBE e escrituração contábil/fiscal continuam sendo atribuições de um contador habilitado. O guia cobre a organização prática e o caminho das licenças operacionais para você saber o que preparar, o que cobrar e evitar atrasos.</p>
+        </details>
+
+        <details>
+          <summary>Como e quando recebo o acesso após o pagamento?</summary>
+          <p>Assim que o pagamento é confirmado pela Kiwify (imediato no Pix e cartão aprovado), você recebe um e-mail automático com login na área de membros para baixar o PDF completo e todos os checklists na hora.</p>
+        </details>
+
+        <details>
+          <summary>Existe alguma cobrança recorrente ou mensalidade?</summary>
+          <p>Não. O investimento de R$ 47,00 é pagamento único e garante acesso vitalício aos arquivos para baixar e usar quantas vezes precisar.</p>
+        </details>
+
+        <details>
+          <summary>Como funciona a garantia de 7 dias?</summary>
+          <p>Você tem 7 dias corridos a partir da compra para avaliar todo o material com calma. Se não ficar satisfeito por qualquer motivo, pode pedir o estorno de 100% do valor diretamente pela plataforma da Kiwify.</p>
+        </details>
+      </div>
+
+      <div style="text-align: center; margin-top: 34px;">
+        <a href="#" class="cta-btn js-checkout-link">Quero o Guia + Checklists por R$ 47</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-brand">Leite Soares Consultoria, Solução e Legalização</div>
+      <p>Material digital de caráter informativo e organizacional sobre regularização empresarial e licenciamento operacional. Não substitui serviços exclusivos de contabilidade ou assessoria jurídica.</p>
+      <p>Pagamento processado com segurança pela plataforma Kiwify. &copy; 2027 Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       CONFIGURAÇÃO ÚNICA DO CHECKOUT (EDITE APENAS A LINHA ABAIXO)
+       Depois de criar o produto na Kiwify, cole seu link de checkout entre as aspas.
+       Todos os botões de compra da página serão atualizados automaticamente.
+       ========================================================================= -->
+  <script>
+    const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/SEU_LINK_AQUI";
+
+    (function () {
+      const buttons = document.querySelectorAll(".js-checkout-link");
+      const currentParams = window.location.search;
+
+      buttons.forEach(function (btn) {
+        if (KIWIFY_CHECKOUT_URL && !KIWIFY_CHECKOUT_URL.includes("SEU_LINK_AQUI")) {
+          const separator = KIWIFY_CHECKOUT_URL.includes("?") ? "&" : "?";
+          btn.href = currentParams
+            ? KIWIFY_CHECKOUT_URL + separator + currentParams.slice(1)
+            : KIWIFY_CHECKOUT_URL;
+          btn.target = "_blank";
+          btn.rel = "noopener noreferrer";
+        } else {
+          btn.href = "#oferta";
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            alert("Configure o link de checkout da Kiwify na variável KIWIFY_CHECKOUT_URL no final do arquivo index.html.");
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
