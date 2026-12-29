@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sainho.github.io/guia-regularizacao/sitemap.xml
