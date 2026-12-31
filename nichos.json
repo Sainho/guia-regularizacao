@@ -1,0 +1,858 @@
+[
+  {
+    "slug": "barbearia",
+    "ramo": "Barbearia",
+    "categoria": "Beleza e Estética",
+    "title": "Como Regularizar uma Barbearia: Alvará, Vigilância e Documentos | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar barbearia: viabilidade do ponto, alvará de funcionamento, exigências da Vigilância Sanitária e Bombeiros.",
+    "h1": "Como regularizar uma barbearia: documentos, alvará e Vigilância Sanitária",
+    "lead": "Antes de abrir ou reformar sua barbearia, organize a documentação do ponto e os requisitos sanitários básicos para evitar exigências que travam o alvará.",
+    "risco_nota": "Barbearias costumam enquadrar-se em baixo ou médio risco sanitário dependendo do município e se oferecem apenas corte/barba ou também venda de bebidas e procedimentos estéticos. Mesmo quando o MEI ou a atividade tem licenciamento simplificado, as normas de higiene e esterilização continuam sujeitas à fiscalização.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na REDESIM/Prefeitura confirmando que o CNAE de cabeleireiros/barbearia é permitido no endereço.",
+      "Cartão CNPJ e CCMEI ou Contrato Social com endereço e metragem coerentes com o contrato de locação e o IPTU.",
+      "Se houver venda de cerveja, café ou produtos cosméticos no balcão, confirmar com o contador a inclusão dos CNAEs secundários corretos antes do licenciamento.",
+      "Verificação do Habite-se ou certidão de regularidade predial exigida pelo município para imóveis comerciais."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária e Bombeiros na barbearia: pontos mais cobrados",
+    "checklist_especifico": [
+      "Higienização e esterilização de materiais: fluxo claro para limpeza de pentes, tesouras, navalhas (lâminas sempre descartáveis) e caixa rígida para descarte de perfurocortantes.",
+      "Lavatório exclusivo para higienização das mãos com sabonete líquido, papel toalha não reciclado e lixeira com tampa e pedal.",
+      "Superfícies, bancadas e pisos laváveis, íntegros e sem infiltrações, além de toalhas limpas armazenadas em local fechado e protegido.",
+      "Certificado válido de controle de pragas (dedetização) e comprovante de limpeza da caixa d'água mantidos em pasta no local.",
+      "Corpo de Bombeiros (CLCB/AVCB): conferir sinalização, extintores dentro da validade e se o prédio/sala já possui regularização vigente."
+    ],
+    "erros_comuns": [
+      "Servir bebidas ou montar área de bar dentro da barbearia sem incluir a atividade correspondente e sem checar as regras sanitárias adicionais.",
+      "Descartar lâminas usadas em lixo comum em vez de coletor rígido apropriado para perfurocortantes.",
+      "Alugar sala em galeria ou imóvel residencial sem confirmar antes se a prefeitura libera o uso comercial naquele CEP."
+    ],
+    "faqs": [
+      [
+        "Barbearia MEI precisa de licença da Vigilância Sanitária?",
+        "Varia por município e grau de risco. Muitas prefeituras oferecem licenciamento simplificado ou dispensa de vistoria prévia para barbearias de baixo risco, mas o cumprimento das regras de higiene, descarte de lâminas e limpeza continua obrigatório e fiscalizável."
+      ],
+      [
+        "Posso vender bebidas e cosméticos na barbearia?",
+        "Pode, desde que os CNAEs secundários estejam regularizados (pelo seu contador) e a licença municipal e sanitária contemple o comércio desses itens."
+      ],
+      [
+        "O Guia & Checklist Prático faz a abertura do meu CNPJ?",
+        "Não. Abertura de CNPJ, alteração de CNAEs e rotinas contábeis são atos exclusivos de contador. O guia é um material digital em PDF para você organizar documentos e conferir as etapas de regularização operacional."
+      ]
+    ]
+  },
+  {
+    "slug": "lanchonete-hamburgueria",
+    "ramo": "Lanchonete e Hamburgueria",
+    "categoria": "Alimentação",
+    "title": "Como Regularizar Lanchonete ou Hamburgueria: Checklist Completo | Leite Soares Consultoria",
+    "meta_description": "Veja os documentos e exigências práticas para regularizar lanchonete, hamburgueria ou delivery: alvará, Vigilância Sanitária, exaustão e Bombeiros.",
+    "h1": "Como regularizar uma lanchonete ou hamburgueria sem travar nas vistorias",
+    "lead": "Negócios de alimentação acumulam exigências da Prefeitura, Vigilância Sanitária e Corpo de Bombeiros (gás GLP e exaustão). Organizar a pasta antes da reforma evita retrabalho caro.",
+    "risco_nota": "A manipulação de alimentos e o uso de gás de cozinha normalmente elevam o cuidado exigido na regularização. Mesmo operações focadas apenas em delivery (dark kitchen) precisam confirmar viabilidade de endereço e regras sanitárias municipais.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade aprovada para o CNAE de lanchonete/fornecimento de alimentos preparados antes de assinar o aluguel.",
+      "Verificação de regras municipais e de condomínio sobre fumaça, odores, coifa/exaustão e horário de funcionamento.",
+      "IPTU, contrato de locação comercial e Habite-se alinhados com a metragem real da cozinha e do salão.",
+      "Confirmar necessidade de licença ambiental simplificada ou caixa de gordura regulamentada, conforme norma da cidade."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária e Bombeiros (Gás GLP): o que conferir antes de abrir",
+    "checklist_especifico": [
+      "Cozinha com piso e paredes laváveis, telas milimetradas nas janelas, ralos com trava escamoteável e separação entre área suja e área limpa.",
+      "Controle de temperatura de geladeiras e freezers, etiquetagem de insumos abertos com validade e alimentos sempre fora do contato direto com o chão.",
+      "Manual de Boas Práticas, POPs (Procedimentos Operacionais Padronizados), certificado de controle de pragas e limpeza da caixa d'água.",
+      "Central ou abrigo de gás GLP (botijões P13/P45) conforme norma do Corpo de Bombeiros estadual — botijões soltos dentro da cozinha quente reprovam vistoria.",
+      "Extintores adequados à classe de incêndio da cozinha, iluminação de emergência e placas de sinalização em ordem."
+    ],
+    "erros_comuns": [
+      "Comprar chapa, fritadeira e instalar coifa antes de checar se o ponto comercial aceita atividade de manipulação de alimentos.",
+      "Manter botijões de gás sem ventilação adequada ou mangueiras fora do padrão exigido pelos Bombeiros.",
+      "Deixar para montar POPs, dedetização e limpeza da caixa d'água só depois de receber notificação fiscal."
+    ],
+    "faqs": [
+      [
+        "Hamburgueria só de delivery precisa de alvará e Vigilância Sanitária?",
+        "Em geral, sim. O fato de não ter atendimento presencial no salão não elimina a necessidade de viabilidade do endereço e de licenciamento sanitário para manipulação comercial de alimentos, conforme as regras do seu município."
+      ],
+      [
+        "Preciso de projeto dos Bombeiros para uma lanchonete pequena?",
+        "Depende da metragem, do número de pavimentos e da quantidade/tipo de gás GLP usado. Imóveis menores costumam se enquadrar em processo simplificado (CLCB ou equivalente estadual), mas sempre seguindo regras de segurança para gás."
+      ],
+      [
+        "O que o Guia & Checklist Prático entrega?",
+        "Entrega um PDF orientativo com checklists imprimíveis para você organizar a pasta documental e conferir os principais requisitos antes de protocolar os pedidos."
+      ]
+    ]
+  },
+  {
+    "slug": "clinica-estetica",
+    "ramo": "Clínica de Estética",
+    "categoria": "Beleza e Estética",
+    "title": "Regularização de Clínica de Estética: Alvará, VISA e Documentos | Leite Soares Consultoria",
+    "meta_description": "Saiba o que preparar para regularizar clínica ou estúdio de estética: enquadramento de risco, Vigilância Sanitária, Responsável Técnico e resíduos.",
+    "h1": "Regularização de clínica de estética: o que conferir antes de atender",
+    "lead": "Na estética, a diferença entre procedimentos não invasivos e invasivos muda completamente o nível de exigência sanitária. Confira o checklist antes de investir na sala.",
+    "risco_nota": "Atividades de estética básica costumam ter exigências mais enxutas do que clínicas que realizam procedimentos invasivos ou injetáveis (que frequentemente exigem Responsável Técnico com conselho de classe, PGRSS e, em muitos municípios, projeto arquitetônico sanitário aprovado).",
+    "checklist_alvara": [
+      "Consulta de Viabilidade validando se o prédio comercial ou sala permite serviços de estética e/ou atendimento em saúde.",
+      "Alinhamento exato dos CNAEs no CNPJ conforme os procedimentos realmente oferecidos (estética estética vs. procedimentos de saúde).",
+      "Documentação do imóvel (contrato de locação, IPTU e regularidade do edifício) conferida antes da adequação da sala.",
+      "Verificação do AVCB/CLCB do condomínio ou da sala comercial junto ao Corpo de Bombeiros."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária na estética: itens que mais travam o licenciamento",
+    "checklist_especifico": [
+      "Responsável Técnico (RT) habilitado no conselho de classe correspondente quando os procedimentos exigirem.",
+      "PGRSS (Plano de Gerenciamento de Resíduos de Serviços de Saúde) e contrato com empresa licenciada de coleta, caso gere perfurocortantes ou material biológico.",
+      "Produtos, dermocosméticos e equipamentos com registro regular na ANVISA e manutenção preventiva documentada.",
+      "POPs de biossegurança, higienização de macas, esterilização de instrumentos (autoclave com controle biológico/químico quando aplicável) e pia com acionamento adequado.",
+      "Certificado de controle de pragas, limpeza de reservatório de água e higienização documentada do ar-condicionado (PMOC quando exigido)."
+    ],
+    "erros_comuns": [
+      "Oferecer procedimentos invasivos usando apenas um CNAE de estética simples ou sem Responsável Técnico exigido pela Vigilância local.",
+      "Reformar a sala (divisórias, pias e revestimentos) antes de verificar se o município exige LTA (Laudo Técnico de Avaliação / projeto sanitário).",
+      "Usar equipamentos ou insumos sem nota fiscal ou sem registro válido na ANVISA."
+    ],
+    "faqs": [
+      [
+        "Estúdio de estética em sala comercial pequena precisa de PGRSS?",
+        "Se gerar resíduos de saúde (agulhas, lâminas, algodão com sangue ou secreções), a Vigilância Sanitária normalmente exige PGRSS e comprovação de destinação ambientalmente correta."
+      ],
+      [
+        "Posso abrir clínica de estética como MEI?",
+        "O MEI permite apenas atividades específicas de estética básica previstas na lista oficial; procedimentos de saúde/invasivos ou atividades com exigência de RT geralmente não se enquadram no MEI — confirme o enquadramento com um contador."
+      ],
+      [
+        "O Guia substitui o Laudo Técnico ou o Responsável Técnico?",
+        "Não. O guia é um material orientativo em PDF para organizar sua pasta documental e etapas; laudos técnicos e responsabilidades técnicas exigem profissionais legalmente habilitados."
+      ]
+    ]
+  },
+  {
+    "slug": "pet-shop-banho-tosa",
+    "ramo": "Pet Shop e Banho e Tosa",
+    "categoria": "Saúde e Pet",
+    "title": "Como Regularizar Pet Shop e Banho e Tosa: Licenças e Checklist | Leite Soares Consultoria",
+    "meta_description": "Confira o checklist prático para regularizar pet shop e banho e tosa: alvará, ruído, descarte de pelos/água, Vigilância Sanitária e CRMV.",
+    "h1": "Como regularizar pet shop e banho e tosa: documentos e licenças essenciais",
+    "lead": "Pet shops combinam comércio varejista, higiene animal e — em alguns casos — venda de medicamentos ou atendimento veterinário. Separar bem o escopo evita surpresas na fiscalização.",
+    "risco_nota": "Pet shop que faz apenas comércio de rações/acessórios e banho e tosa tem exigências diferentes de quem comercializa medicamentos veterinários ou presta consultas clínicas (que passam a exigir registro no CRMV e médico-veterinário responsável).",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura verificando zoneamento para atividade com animais e eventuais restrições de ruído na vizinhança.",
+      "Definição clara com o contador dos CNAEs: comércio de artigos pet, banho e tosa, venda de medicamentos veterinários (se houver).",
+      "Contrato de locação, IPTU e Habite-se conferidos com a área usada para loja e sala de banho.",
+      "Licenciamento do Corpo de Bombeiros (CLCB/AVCB) contemplando área de estoque de rações e equipamentos elétricos (secadores/sopradores)."
+    ],
+    "checklist_especifico_titulo": "Estrutura, sanitária e normas técnicas de banho e tosa",
+    "checklist_especifico": [
+      "Área de banho e tosa revestida com pisos e paredes impermeáveis/laváveis, ralos com retentor de pelos e boa ventilação.",
+      "Armazenamento de rações e petiscos sobre estrados ou prateleiras (longe do chão e de produtos químicos), com controle rigoroso de validade.",
+      "Protocolos de higienização de banheiras, mesas, gaiolas e lâminas de tosa entre atendimentos, além de dedetização válida.",
+      "Verificação de registro no CRMV e Responsável Técnico (obrigatório quando há venda de medicamentos veterinários, vacinas, animais vivos ou consultório).",
+      "Atenção a exigências municipais sobre tratamento/destinação da água do banho e isolamento acústico básico."
+    ],
+    "erros_comuns": [
+      "Vender medicamentos veterinários no balcão sem Responsável Técnico veterinário e sem o registro devido.",
+      "Instalar a área de banho e tosa sem ralo retentor de pelos e sem revestimento lavável, reprovando a inspeção.",
+      "Estocar sacos de ração diretamente no piso úmido ou próximos a produtos de limpeza."
+    ],
+    "faqs": [
+      [
+        "Banho e tosa sem clínica veterinária precisa de veterinário responsável?",
+        "Em muitos estados e municípios, atividades estritamente de estética animal (banho e tosa sem venda de medicamentos ou animais) têm regras mais simples, mas a exigência pode variar conforme o escopo e a fiscalização regional. Confirme no CRMV do seu estado e na prefeitura."
+      ],
+      [
+        "Posso vender ração a granel?",
+        "A venda de ração fracionada costuma exigir recipientes fechados, identificação clara de lote, fabricante e validade original, conforme normas sanitárias e de defesa do consumidor."
+      ],
+      [
+        "Como o Guia & Checklist Prático ajuda?",
+        "Reúne em PDF os checklists práticos para você organizar documentos do imóvel, viabilidade, alvará, sanitária, bombeiros e ambiental sem esquecer etapas."
+      ]
+    ]
+  },
+  {
+    "slug": "cafeteria-padaria",
+    "ramo": "Cafeteria, Confeitaria e Padaria",
+    "categoria": "Alimentação",
+    "title": "Regularização de Cafeteria, Confeitaria ou Padaria: Checklist Prático | Leite Soares Consultoria",
+    "meta_description": "Veja o checklist de documentos e requisitos para regularizar cafeteria, confeitaria ou padaria: alvará, Vigilância Sanitária, fornos e Bombeiros.",
+    "h1": "Regularização de cafeteria, confeitaria ou padaria: o que preparar antes de abrir",
+    "lead": "Entre vitrines refrigeradas, fornos, manipulação de farinhas/laticínios e atendimento ao público, organizar a documentação e o layout antes da reforma economiza tempo e dinheiro.",
+    "risco_nota": "A classificação de risco depende se o local apenas revende produtos prontos ou fabrica pães, bolos e salgados no próprio endereço. Produção própria exige atenção redobrada ao fluxo da cozinha, estocagem de secos e refrigeração.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura para os CNAEs de cafeteria/padaria/confeitaria (produção própria ou revenda).",
+      "Conferência de IPTU, metragem do imóvel, contrato de locação e Habite-se antes de contratar marcenaria e equipamentos.",
+      "Verificação de regras municipais para uso de calçada (mesas e cadeiras externas geralmente exigem autorização própria).",
+      "Licenciamento dos Bombeiros (CLCB/AVCB) levando em conta carga elétrica de fornos/máquinas de café e eventual uso de gás GLP."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária em cafeterias e padarias: pontos críticos",
+    "checklist_especifico": [
+      "Vitrines e expositores protegidos contra contaminação e operando na temperatura correta para alimentos frios (recheios, laticínios) ou quentes (estufas).",
+      "Separação entre área de manipulação/confeitaria, estoque de secos (sobre estrados/prateleiras) e produtos de limpeza.",
+      "Pia exclusiva para lavagem de mãos na cozinha/balcão com sabonete líquido, papel toalha e lixeira com pedal.",
+      "POPs, Manual de Boas Práticas, controle de pragas dentro do prazo, limpeza da caixa d'água e capacitação da equipe em boas práticas.",
+      "Rotulagem e controle de validade de massas, caldas, cremes e produtos embalados para viagem."
+    ],
+    "erros_comuns": [
+      "Colocar mesas na calçada ou toldo avançando a via pública sem permissão específica da prefeitura.",
+      "Deixar salgados e doces com recheio perecível em temperatura ambiente fora das faixas seguras na vistoria.",
+      "Misturar depósito de embalagens/ingredientes com área de banheiro ou materiais de limpeza."
+    ],
+    "faqs": [
+      [
+        "Confeitaria artesanal em casa pode ser regularizada?",
+        "Depende do código de zoneamento e das regras da Vigilância Sanitária do seu município. Algumas cidades permitem produção artesanal em cozinha exclusiva ou em imóvel misto para baixo risco; outras exigem espaço separado da residência."
+      ],
+      [
+        "Cafeteria pequena só com revenda de bolos prontos tem menos exigências?",
+        "Em geral, a ausência de manipulação complexa e de gás GLP simplifica o processo, mas continuam valendo regras de armazenamento, refrigeração, validade e alvará."
+      ],
+      [
+        "O Guia inclui modelos de POP ou projeto arquitetônico?",
+        "Não. O material é um guia digital orientativo com checklists práticos de conferência das etapas e da pasta documental de regularização."
+      ]
+    ]
+  },
+  {
+    "slug": "salao-de-beleza",
+    "ramo": "Salão de Beleza",
+    "categoria": "Beleza e Estética",
+    "title": "Documentos e Licenças para Salão de Beleza: Checklist Prático | Leite Soares Consultoria",
+    "meta_description": "Confira o passo a passo documental para regularizar salão de beleza: viabilidade, alvará, Vigilância Sanitária, autoclave e Bombeiros.",
+    "h1": "Como regularizar um salão de beleza: documentos, alvará e Vigilância Sanitária",
+    "lead": "Salões de beleza que oferecem manicure, pedicure, química capilar e depilação passam por verificações específicas de biossegurança. Confira o checklist antes de protocolar.",
+    "risco_nota": "Embora muitos salões pequenos se beneficiem de licenciamento simplificado, serviços como manicure/pedicure e depilação envolvem risco de contaminação biológica e exigem rotina rigorosa de esterilização ou uso de itens descartáveis.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade no endereço escolhido antes de reformar lavatórios e rede hidráulica.",
+      "CNPJ/Contrato Social ou CCMEI atualizado, com atenção à organização jurídica caso trabalhe com profissionais parceiros (Lei do Salão-Parceiro, acompanhada por contador).",
+      "IPTU, contrato de locação comercial e documento de regularidade do imóvel alinhados.",
+      "Certificado do Corpo de Bombeiros (CLCB/AVCB) compatível com a metragem e a instalação elétrica do salão."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária no salão de beleza: o que é verificado",
+    "checklist_especifico": [
+      "Esterilização correta de alicates e espátulas metálicas (autoclave com envelopes datados e teste de validação) ou kit individual/descartável.",
+      "Cera de depilação estritamente descartável (proibido reaproveitar), espátulas descartáveis e lençol de papel trocado a cada cliente.",
+      "Cosméticos, tinturas e alisantes com registro/notificação regular na ANVISA e dentro do prazo de validade.",
+      "Boa ventilação na área de procedimentos químicos, lavatório para mãos equipado e local fechado para guarda de toalhas limpas.",
+      "Dedetização válida, limpeza da caixa d'água e lixeiras com tampa acionada por pedal."
+    ],
+    "erros_comuns": [
+      "Usar estufa doméstica ou apenas álcool 70% em alicates de manicure onde a Vigilância local exige autoclave.",
+      "Guardar produtos químicos fracionados em potes sem rótulo de origem e data de validade.",
+      "Reformar a rede elétrica para vários secadores sem revisar a carga e a segurança exigida para vistoria."
+    ],
+    "faqs": [
+      [
+        "Estufa ainda é aceita pela Vigilância Sanitária para manicure?",
+        "Na maior parte dos municípios brasileiros, a estufa deixou de ser aceita ou sofre restrições severas, sendo exigida autoclave com embalagem própria e controle de esterilização. Verifique a norma da Vigilância local."
+      ],
+      [
+        "Salão-parceiro muda o alvará do imóvel?",
+        "O estabelecimento principal continua responsável pela regularização do ponto (alvará, bombeiros e sanitária). Os contratos de parceria e tributação devem ser estruturados com um contador."
+      ],
+      [
+        "O Guia serve para qualquer cidade?",
+        "O guia apresenta a estrutura prática e checklists baseados na lógica nacional (REDESIM e órgãos licenciadores), orientando você sobre o que conferir junto à prefeitura e órgãos do seu município."
+      ]
+    ]
+  },
+  {
+    "slug": "mercadinho-minimercado",
+    "ramo": "Mercadinho e Minimercado",
+    "categoria": "Comércio e Serviços",
+    "title": "Regularização de Mercadinho ou Minimercado: Alvará e Licenças | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar mercadinho, mercearia ou minimercado: viabilidade, alvará, Vigilância Sanitária, refrigeração e Bombeiros.",
+    "h1": "Como regularizar um mercadinho ou minimercado: documentos e vistorias",
+    "lead": "Minimercados lidam com grande variedade de mercadorias (secos, frios, hortifrúti, limpeza e bebidas). Organizar a documentação e a separação de setores evita autuações logo na abertura.",
+    "risco_nota": "A exigência sanitária e de Bombeiros cresce bastante se o mercadinho incluir açougue, padaria ou fatiamento de frios no local, em comparação a uma mercearia que só vende produtos industrializados lacrados.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura para comércio varejista de mercadorias em geral (minimercado/mercearia).",
+      "Alinhamento de CNAEs e Inscrição Estadual (com o contador) para circulação de mercadorias e emissão de NFC-e.",
+      "Contrato de locação, IPTU, Habite-se e conferência de acessibilidade e área de carga/descarga.",
+      "Corpo de Bombeiros (CLCB/AVCB) compatível com a área total (incluindo depósito) e carga de incêndio do estoque."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária e estoque no minimercado",
+    "checklist_especifico": [
+      "Separação física clara nas prateleiras e no depósito entre alimentos, produtos de limpeza/químicos e rações.",
+      "Todos os produtos no depósito sobre paletes/estrados ou prateleiras, afastados do piso e das paredes.",
+      "Controle rigoroso de temperatura de geladeiras, ilhas de congelados e balcão de laticínios/frios.",
+      "Rotina documentada de conferência de validade, dedetização periódica e comprovante de limpeza da caixa d'água.",
+      "Se houver fatiamento de frios ou açougue interno: área própria higienizável, etiquetagem de fracionados e POPs sanitários."
+    ],
+    "erros_comuns": [
+      "Deixar fardos de bebidas, arroz ou açúcar encostados diretamente no chão do depósito.",
+      "Fatiar queijos e presuntos sem estrutura sanitária adequada e sem etiqueta com data de fatiamento e validade.",
+      "Esquecer de computar a área do depósito/mezanino na metragem informada no pedido de Bombeiros e Alvará."
+    ],
+    "faqs": [
+      [
+        "Minimercado que só vende industrializados fechados precisa de Vigilância Sanitária?",
+        "Em grande parte das cidades, sim — ainda que com trâmite simplificado — porque armazena e comercializa alimentos perecíveis e bebidas sujeitos à fiscalização de validade e temperatura."
+      ],
+      [
+        "Posso incluir padaria ou açougue depois?",
+        "Pode, mas será necessário atualizar CNAEs com o contador e complementar o licenciamento sanitário e estrutural para esses novos setores."
+      ],
+      [
+        "Qual a vantagem do Guia & Checklist Prático?",
+        "Centraliza em um PDF simples todos os checklists de documentos e etapas para você não esquecer nada antes de protocolar nos órgãos."
+      ]
+    ]
+  },
+  {
+    "slug": "oficina-mecanica",
+    "ramo": "Oficina Mecânica e Auto Elétrica",
+    "categoria": "Automotivo",
+    "title": "Licenças para Oficina Mecânica: Alvará, Bombeiros e Ambiental | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar oficina mecânica e auto elétrica: zoneamento, alvará, Corpo de Bombeiros, licenciamento ambiental e óleo usado.",
+    "h1": "Regularização de oficina mecânica: alvará, Bombeiros e licenciamento ambiental",
+    "lead": "Oficinas mecânicas enfrentam regras rígidas de zoneamento, prevenção contra incêndio e destinação de resíduos (óleo lubrificante e filtros). Confira o checklist antes de fechar o galpão.",
+    "risco_nota": "Diferente de escritórios ou lojas simples, oficinas mecânicas frequentemente exigem atenção especial ao Licenciamento Ambiental (ou dispensa formal) e ao Corpo de Bombeiros devido a óleos, graxas, solventes, compressores e risco de ruído.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura confirmando que o zoneamento da rua permite oficina mecânica/funilaria/auto elétrica (muitas áreas residenciais proíbem).",
+      "Verificação do espaço interno para veículos — consertar carros na calçada ou via pública costuma gerar multa e cassação do alvará.",
+      "Contrato de locação, IPTU e Habite-se compatíveis com galpão/imóvel de uso comercial ou industrial leve.",
+      "CNPJ com CNAEs exatos (manutenção mecânica, elétrica, troca de óleo, venda de peças) definidos com o contador."
+    ],
+    "checklist_especifico_titulo": "Meio Ambiente e Bombeiros na oficina mecânica",
+    "checklist_especifico": [
+      "Piso impermeável e caixa separadora de água e óleo (CSAO) quando houver lavagem de peças, motores ou risco de escoamento de óleo.",
+      "Armazenamento seguro de óleo lubrificante usado ou contaminado (OLUC) e coleta comprovada por empresa coletora autorizada pela ANP/órgão ambiental.",
+      "Separação e destinação adequada de resíduos perigosos: estopas contaminadas, filtros de óleo, baterias e embalagens plásticas de lubrificantes.",
+      "Corpo de Bombeiros (CLCB/AVCB): extintores adequados para líquidos inflamáveis e equipamentos elétricos, rotas livres e sinalização.",
+      "Controle de ruído e odores (principalmente se houver lanternagem, solda ou pintura automotiva, que exigem cabine/filtragem)."
+    ],
+    "erros_comuns": [
+      "Alugar galpão em rua estritamente residencial onde a Consulta de Viabilidade indefere oficina mecânica.",
+      "Descartar óleo usado, água de lavagem ou estopas com graxa na rede de esgoto ou lixo comum.",
+      "Adicionar pintura automotiva depois de aberta a oficina sem licenciamento ambiental específico."
+    ],
+    "faqs": [
+      [
+        "Toda oficina mecânica precisa de Licença Ambiental?",
+        "Depende do porte, dos serviços executados e da legislação ambiental do estado/município. Mesmo quando há dispensa de licença ambiental completa, a comprovação de destinação correta de óleo usado e resíduos contaminados costuma ser cobrada."
+      ],
+      [
+        "Auto elétrica pequena tem menos exigências que oficina com troca de óleo?",
+        "Em geral sim, pois gera menos efluentes oleosos, mas ainda exige viabilidade de endereço, alvará, Bombeiros e descarte adequado de baterias."
+      ],
+      [
+        "O Guia substitui um engenheiro ambiental ou de segurança?",
+        "Não. O guia ajuda você a organizar documentos, entender o roteiro e evitar erros básicos antes de contratar projetos técnicos específicos quando exigidos."
+      ]
+    ]
+  },
+  {
+    "slug": "consultorio-odontologico",
+    "ramo": "Consultório Odontológico",
+    "categoria": "Saúde e Pet",
+    "title": "Regularização de Consultório Odontológico: VISA, Alvará e CNES | Leite Soares Consultoria",
+    "meta_description": "Veja o checklist operacional para regularizar consultório odontológico: Vigilância Sanitária, LTA, PGRSS, CNES, raio-X e alvará.",
+    "h1": "Regularização de consultório odontológico: documentos e licenças principais",
+    "lead": "Consultórios odontológicos passam por uma das rotinas de licenciamento mais detalhadas entre pequenos negócios. Preparar a pasta antes da obra evita refazer instalações.",
+    "risco_nota": "Serviços odontológicos envolvem biossegurança, esterilização de instrumentais, resíduos de saúde e frequentemente equipamento de raio-X — por isso a Vigilância Sanitária costuma exigir licenciamento prévio antes do início dos atendimentos.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade no endereço (prédio comercial ou sala térrea) validando atividade odontológica e acessibilidade.",
+      "Registro do profissional e da clínica no CRO (Conselho Regional de Odontologia) e definição do Responsável Técnico.",
+      "Cadastro Nacional de Estabelecimentos de Saúde (CNES) atualizado junto à secretaria municipal de saúde.",
+      "Alvará de funcionamento municipal e regularidade do prédio/sala junto ao Corpo de Bombeiros."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária no consultório odontológico: itens obrigatórios",
+    "checklist_especifico": [
+      "Projeto Arquitetônico / LTA aprovado na Vigilância Sanitária (quando exigido no município) antes de executar a reforma da sala e da central de esterilização (CME).",
+      "Fluxo unidirecional de esterilização (área suja -> limpeza -> embalagem -> autoclave -> guarda limpa) com testes biológicos e químicos registrados.",
+      "PGRSS (Plano de Gerenciamento de Resíduos de Serviços de Saúde) e contrato ativo com empresa coletora licenciada.",
+      "Documentação do equipamento de raio-X odontológico (registro ANVISA, levantamento radiométrico/testes de controle de qualidade conforme norma vigente).",
+      "POPs de biossegurança, higienização do ar-condicionado, dedetização válida, limpeza da caixa d'água e registro na ANVISA de equipamentos e materiais."
+    ],
+    "erros_comuns": [
+      "Executar toda a marcenaria e pontos hidráulicos da sala antes de conferir as dimensões e fluxos aceitos pela Vigilância Sanitária local.",
+      "Deixar o cadastro no CNES ou o contrato de coleta de resíduos para depois da vistoria.",
+      "Não manter os registros periódicos dos testes de autoclave arquivados em pasta física."
+    ],
+    "faqs": [
+      [
+        "Posso começar a atender enquanto o pedido na Vigilância Sanitária está em análise?",
+        "Como odontologia envolve risco sanitário relevante, a maioria dos municípios exige a licença sanitária emitida antes do início dos atendimentos. Confirme a regra local antes de abrir a agenda."
+      ],
+      [
+        "Consultório de profissional autônomo (CPF) também precisa de licença sanitária e alvará?",
+        "Sim. O licenciamento sanitário e o alvará do estabelecimento aplicam-se tanto a consultórios vinculados a CNPJ quanto a autônomos atuando em sala física."
+      ],
+      [
+        "O Guia substitui consultoria de arquitetura hospitalar?",
+        "Não. O guia organiza a visão completa das etapas e checklists documentais; plantas e laudos sanitários exigem arquiteto/engenheiro habilitado quando cobrados pelo município."
+      ]
+    ]
+  },
+  {
+    "slug": "academia-studio-pilates",
+    "ramo": "Academia e Studio de Pilates",
+    "categoria": "Saúde e Pet",
+    "title": "Como Regularizar Academia ou Studio de Pilates: Licenças e Checklist | Leite Soares Consultoria",
+    "meta_description": "Confira o que é preciso para regularizar academia, crossfit ou studio de pilates: alvará, Bombeiros, CREF/CREFITO, acessibilidade e ruído.",
+    "h1": "Como regularizar academia ou studio de pilates: documentos e licenças",
+    "lead": "Academias e studios reúnem circulação de alunos, equipamentos, exigência de conselho profissional e normas de segurança do Corpo de Bombeiros. Veja o que conferir antes de abrir.",
+    "risco_nota": "A regularização operacional envolve a Prefeitura, o Corpo de Bombeiros e o conselho de classe correspondente à atividade (CREF para Educação Física e/ou CREFITO quando o pilates for prestado como atividade de Fisioterapia).",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura checando zoneamento, capacidade de público e restrições de som/impacto (especialmente para crossfit ou musculação em áreas mistas).",
+      "Registro do estabelecimento e indicação de Responsável Técnico no CREF (Educação Física) e/ou CREFITO (Fisioterapia, no caso de pilates clínico).",
+      "IPTU, contrato de locação e Habite-se conferidos com a metragem real (incluindo mezaninos e vestiários).",
+      "Verificação de acessibilidade (entrada, circulação e sanitário adaptado) conforme porte e código de obras municipal."
+    ],
+    "checklist_especifico_titulo": "Bombeiros, higiene e segurança do espaço físico",
+    "checklist_especifico": [
+      "AVCB ou CLCB do Corpo de Bombeiros: atenção à lotação máxima, largura de saídas de emergência, sinalização fotoluminescente e extintores.",
+      "Higiene e estrutura sanitária: vestiários/banheiros ventilados, bebedouro com manutenção de filtro documentada e rotina de limpeza de colchonetes e aparelhos.",
+      "Climatização e ventilação: manutenção registrada de aparelhos de ar-condicionado (PMOC quando a capacidade térmica exigir).",
+      "Controle de pragas válido, limpeza periódica da caixa d'água e pasta documental acessível na recepção.",
+      "Se houver lanchonete interna ou venda de suplementos: incluir os CNAEs correspondentes e checar as exigências sanitárias."
+    ],
+    "erros_comuns": [
+      "Montar box de treino funcional ou musculação em andar superior sem verificar a carga estrutural e o isolamento acústico/impacto.",
+      "Abrir studio de pilates sem regularizar o registro no conselho profissional adequado (CREF ou CREFITO).",
+      "Desconsiderar a exigência de vestiário ou banheiro acessível ao reformar o imóvel."
+    ],
+    "faqs": [
+      [
+        "Studio pequeno de pilates em sala comercial precisa de alvará e Bombeiros?",
+        "Sim, normalmente precisa de consulta de viabilidade, licenciamento municipal (ou dispensa conforme regra local) e regularização de Bombeiros da sala ou do edifício."
+      ],
+      [
+        "Preciso de licença da Vigilância Sanitária para academia?",
+        "Varia por município: muitas prefeituras exigem licença ou cadastro sanitário principalmente para academias com vestiários, piscina ou serviços ligados à fisioterapia."
+      ],
+      [
+        "O que encontro no Guia & Checklist Prático?",
+        "Um roteiro prático em PDF com checklists para montar sua pasta de documentos e acompanhar cada órgão licenciador sem se perder."
+      ]
+    ]
+  },
+  {
+    "slug": "restaurante-marmitaria",
+    "ramo": "Restaurante e Marmitaria",
+    "categoria": "Alimentação",
+    "title": "Regularização de Restaurante e Marmitaria: Alvará, VISA e Bombeiros | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar restaurante, self-service ou marmitaria: viabilidade, alvará, Vigilância Sanitária, exaustão e gás GLP.",
+    "h1": "Regularização de restaurante e marmitaria: checklist antes de inaugurar",
+    "lead": "Restaurantes e marmitarias têm volume constante de preparo quente e alto rigor sanitário. Organizar cozinha, documentação e segurança de gás desde o início evita interdições.",
+    "risco_nota": "Cozinhas comerciais com preparo contínuo de refeições normalmente passam por vistoria sanitária, exigem atenção redobrada ao sistema de exaustão, caixa de gordura e normas do Corpo de Bombeiros para central de gás GLP.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade aprovada para restaurante/fornecimento de refeições preparadas antes de fechar contrato do imóvel.",
+      "Conferência do IPTU, Habite-se e metragem total (cozinha, estoque, salão de clientes e banheiros).",
+      "Verificação de exigências municipais para caixa de gordura, coleta de óleo de fritura e descarte de resíduos orgânicos.",
+      "Licenciamento dos Bombeiros (CLCB/AVCB) contemplando lotação do salão e armazenamento externo/ventilado de gás GLP."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária na cozinha comercial: checklist de conferência",
+    "checklist_especifico": [
+      "Fluxo organizado sem cruzamento entre recebimento de mercadorias, preparo, cocção e saída de lixo.",
+      "Controle rigoroso de cadeia fria e quente: balcões térmicos, refrigeração monitorada e etiquetas de validade em todos os insumos abertos.",
+      "Manual de Boas Práticas, POPs implementados, ASO da equipe (conforme orientação trabalhista/sanitária local) e curso de boas práticas.",
+      "Telas milimetradas, ralos sifonados com fechamento, lavatório exclusivo para mãos na cozinha e lixeiras com tampa acionada por pedal.",
+      "Certificado de controle de pragas, limpeza semestral da caixa d'água e comprovante de destinação correta de óleo de cozinha usado."
+    ],
+    "erros_comuns": [
+      "Usar o mesmo acesso ou horário para entrada de alimentos frescos e retirada de sacos de lixo.",
+      "Deixar marmitas prontas ou alimentos cozidos esfriando em temperatura ambiente por horas sem controle térmico.",
+      "Negligenciar a manutenção da coifa e dutos de exaustão, aumentando risco de incêndio e reclamações de vizinhos."
+    ],
+    "faqs": [
+      [
+        "Marmitaria que funciona apenas por entrega precisa de licença sanitária?",
+        "Sim, a produção comercial de refeições para entrega está sujeita às normas da Vigilância Sanitária municipal, mesmo sem salão aberto ao público."
+      ],
+      [
+        "Restaurante precisa de nutricionista responsável?",
+        "A obrigatoriedade de Responsável Técnico (nutricionista) varia conforme o porte, o número de refeições/dia e a legislação municipal/estadual. Em pequenos negócios, muitas cidades aceitam capacitação em boas práticas do proprietário/manipulador."
+      ],
+      [
+        "O Guia serve para restaurante pequeno e delivery?",
+        "Sim. O PDF apresenta os checklists práticos das principais etapas operacionais para organizar sua pasta antes de protocolar nos órgãos."
+      ]
+    ]
+  },
+  {
+    "slug": "farmacia-drogaria",
+    "ramo": "Farmácia e Drogaria",
+    "categoria": "Saúde e Pet",
+    "title": "Licenciamento Operacional para Farmácia e Drogaria: Checklist | Leite Soares Consultoria",
+    "meta_description": "Entenda a sequência operacional para regularizar farmácia ou drogaria: alvará, CRF, Vigilância Sanitária, AFE na ANVISA e SNGPC.",
+    "h1": "Licenciamento para farmácia e drogaria: visão organizada das etapas",
+    "lead": "Abrir uma farmácia ou drogaria exige coordenação entre Prefeitura, Bombeiros, Conselho de Farmácia (CRF), Vigilância Sanitária e ANVISA (AFE). A ordem dos protocolos faz toda a diferença.",
+    "risco_nota": "Farmácias e drogarias são atividades de alto rigor regulatório e NÃO podem iniciar o funcionamento antes de obter as autorizações sanitárias e a Autorização de Funcionamento de Empresa (AFE) na ANVISA.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura e verificação da regularidade predial (IPTU, contrato, Habite-se e acessibilidade).",
+      "CNPJ constituído com CNAE específico de comércio varejista de produtos farmacêuticos (conduzido pelo contador).",
+      "Certidão de Regularidade no Conselho Regional de Farmácia (CRF) com farmacêutico Responsável Técnico presente em todo o horário de funcionamento.",
+      "Alvará de funcionamento municipal e AVCB/CLCB do Corpo de Bombeiros em dia."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária e ANVISA: requisitos indispensáveis",
+    "checklist_especifico": [
+      "Licença Sanitária local (municipal ou estadual) — frequentemente antecedida de aprovação de planta/layout (LTA) contendo área de dispensação, sala de serviços farmacêuticos (se houver), armário de controlados e quarentena.",
+      "AFE (Autorização de Funcionamento de Empresa) publicada pela ANVISA no Diário Oficial antes de comprar e vender medicamentos.",
+      "Manual de Boas Práticas Farmacêuticas, POPs completos e PGRSS com contrato de coleta de resíduos de saúde/perfurocortantes.",
+      "Controle diário de temperatura e umidade do ambiente e de refrigeradores de termolábeis com termohigrômetros calibrados.",
+      "Armário com chave/segurança para medicamentos sujeitos a controle especial e adequação às regras vigentes de escrituração sanitária."
+    ],
+    "erros_comuns": [
+      "Encomendar estoque de medicamentos antes da publicação da AFE na ANVISA e da licença sanitária.",
+      "Montar a loja sem prever espaço isolado para quarentena de vencidos, sala de aplicação (se for oferecer) e controle de temperatura.",
+      "Subestimar o prazo total de análise entre Vigilância local e ANVISA, assumindo aluguel sem carência suficiente."
+    ],
+    "faqs": [
+      [
+        "Posso abrir a farmácia vendendo só perfumaria enquanto aguardo a AFE?",
+        "Não é recomendável operar como farmácia/drogaria sem as licenças concluídas; qualquer operação provisória exige alinhamento estrito com a Vigilância Sanitária local e com seu contador."
+      ],
+      [
+        "O Guia & Checklist Prático substitui o farmacêutico RT ou consultoria regulatória ANVISA?",
+        "Não. O guia é um material introdutório e organizacional em PDF para estruturar sua pasta e etapas; o licenciamento de drogarias exige obrigatoriamente farmacêutico RT habilitado."
+      ],
+      [
+        "A Planilha de Controle de Licenças ajuda depois de aberta?",
+        "Sim, pois farmácias têm múltiplas renovações anuais (CRF, alvará, licença sanitária, calibração de termômetros, dedetização e Bombeiros) que não podem vencer."
+      ]
+    ]
+  },
+  {
+    "slug": "loja-de-roupas",
+    "ramo": "Loja de Roupas e Varejo",
+    "categoria": "Comércio e Serviços",
+    "title": "Como Regularizar Loja de Roupas: Alvará, Bombeiros e Documentos | Leite Soares Consultoria",
+    "meta_description": "Veja o checklist prático para regularizar loja de roupas, calçados ou acessórios: viabilidade, dispensa ou alvará, Bombeiros e fachada.",
+    "h1": "Como regularizar loja de roupas e comércio varejista sem burocracia desnecessária",
+    "lead": "Lojas de roupas, calçados e acessórios têm processo mais leve do que alimentação ou saúde, mas ainda exigem cuidados com viabilidade, Bombeiros e letreiro/fachada.",
+    "risco_nota": "Em muitos municípios, lojas de varejo de pequeno porte (baixo risco pela Lei da Liberdade Econômica) conseguem dispensa de alvará ou licenciamento automático — porém regras de zoneamento, Bombeiros e publicidade na fachada continuam valendo.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na REDESIM/Prefeitura confirmando que o endereço permite comércio varejista.",
+      "CNPJ, Contrato Social ou CCMEI e Inscrição Estadual (para emissão de nota fiscal de mercadorias, alinhada com o contador).",
+      "Contrato de locação comercial, espelho do IPTU e confirmação de regularidade do imóvel/galeria.",
+      "Verificação de autorização municipal para placa/letreiro/toldo de fachada (muitas cidades têm Lei de Publicidade / Cidade Limpa com multa pesada)."
+    ],
+    "checklist_especifico_titulo": "Bombeiros e estrutura da loja: o que não esquecer",
+    "checklist_especifico": [
+      "CLCB ou AVCB do Corpo de Bombeiros: atenção especial ao estoque de tecidos/caixas (carga combustível), distância de luminárias e extintores válidos.",
+      "Saídas de emergência e corredores livres (evite bloquear passagens com araras ou caixas de estoque).",
+      "Acessibilidade básica na entrada e, quando exigido pelo porte da loja, provador acessível.",
+      "Direitos básicos expostos conforme exigência local (ex.: exemplar do Código de Defesa do Consumidor e informações claras de preço e troca)."
+    ],
+    "erros_comuns": [
+      "Instalar fachada luminosa grande ou cavalete na calçada sem consultar a norma de publicidade da prefeitura.",
+      "Achar que por ser loja pequena nunca precisará de regularização do Corpo de Bombeiros ou da galeria.",
+      "Alugar ponto em rua residencial acreditando que loja de roupas pode abrir em qualquer lugar."
+    ],
+    "faqs": [
+      [
+        "Loja de roupas MEI precisa de alvará de funcionamento?",
+        "Muitos municípios dispensam o alvará para MEI de baixo risco com base na Lei da Liberdade Econômica, mas ainda exigem que o endereço respeite o zoneamento e normas de segurança e fachada. Sempre confira na prefeitura local."
+      ],
+      [
+        "Loja de roupas precisa de Vigilância Sanitária?",
+        "Em regra, não — a menos que também comercialize cosméticos, alimentos ou produtos sujeitos ao controle sanitário."
+      ],
+      [
+        "Vale a pena ter o Guia & Checklist Prático para uma loja simples?",
+        "Sim, porque ele evita que você alugue um ponto irregular, pague multas de fachada ou perca prazos de renovação do imóvel e dos Bombeiros."
+      ]
+    ]
+  },
+  {
+    "slug": "clinica-veterinaria",
+    "ramo": "Clínica Veterinária",
+    "categoria": "Saúde e Pet",
+    "title": "Regularização de Clínica Veterinária: CRMV, VISA e Alvará | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar clínica ou consultório veterinário: CRMV, Responsável Técnico, Vigilância Sanitária, PGRSS e alvará.",
+    "h1": "Regularização de clínica veterinária: documentos e licenças essenciais",
+    "lead": "Clínicas e consultórios veterinários respondem ao CRMV, à Prefeitura, ao Corpo de Bombeiros e à Vigilância Sanitária — com regras extras quando há cirurgias, internação ou raio-X.",
+    "risco_nota": "A complexidade muda conforme o enquadramento do CRMV (consultório, clínica ou hospital veterinário). Procedimentos cirúrgicos, internação, medicamentos controlados e radiologia ampliam as exigências estruturais e sanitárias.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade no endereço verificando zoneamento para serviços veterinários e eventuais restrições a internação/ruído.",
+      "Registro da pessoa jurídica e ART (Anotação de Responsabilidade Técnica) de médico-veterinário junto ao CRMV estadual.",
+      "IPTU, contrato de locação e Habite-se compatíveis com o uso de saúde animal.",
+      "Alvará municipal e AVCB/CLCB do Corpo de Bombeiros."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária e normas do CRMV: pontos críticos",
+    "checklist_especifico": [
+      "Estrutura física conforme resolução do CFMV/CRMV para o porte escolhido (recepção, sala de atendimento lavável, área de isolamento/cirurgia quando aplicável).",
+      "PGRSS (Plano de Gerenciamento de Resíduos de Serviços de Saúde) e contrato ativo com coletora licenciada para perfurocortantes e resíduos biológicos.",
+      "Cadastro e controle rigoroso para compra, guarda e prescrição de medicamentos controlados (SIPEAGRO/MAPA e normas sanitárias aplicáveis).",
+      "Controle de temperatura da geladeira exclusiva de vacinas com registro diário e termômetro calibrado.",
+      "Se houver aparelho de raio-X veterinário: documentação de proteção radiológica e licenciamento específico."
+    ],
+    "erros_comuns": [
+      "Guardar vacinas veterinárias na mesma geladeira de alimentos da equipe ou sem controle diário de temperatura.",
+      "Iniciar atendimentos antes de protocolar o registro da clínica e a ART do médico-veterinário no CRMV.",
+      "Não possuir contrato de coleta para resíduos biológicos e carcaças conforme norma ambiental/sanitária."
+    ],
+    "faqs": [
+      [
+        "Qual a diferença de licenciamento entre consultório e clínica veterinária?",
+        "Consultório realiza consultas e procedimentos ambulatoriais básicos (sem cirurgias nem internação); clínica pode incluir cirurgias e internação diurna/noturna conforme estrutura aprovada pelo CRMV e pela Vigilância."
+      ],
+      [
+        "Clínica veterinária precisa de licença ambiental?",
+        "Em muitos municípios, o controle ambiental é atendido pelo PGRSS e coleta licenciada de resíduos de saúde, mas clínicas maiores ou com crematório/efluentes específicos podem ter exigências adicionais."
+      ],
+      [
+        "O Guia substitui o acompanhamento do CRMV?",
+        "Não. O guia organiza o checklist documental geral e ajuda você a estruturar os processos paralelos junto à prefeitura, bombeiros e vigilância sem retrabalho."
+      ]
+    ]
+  },
+  {
+    "slug": "escola-infantil-creche",
+    "ramo": "Escola Infantil, Creche e Curso Livre",
+    "categoria": "Comércio e Serviços",
+    "title": "Regularização de Escola Infantil, Creche ou Curso Livre | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar escola infantil, creche ou curso livre: alvará, Bombeiros, Vigilância Sanitária e credenciamento educacional.",
+    "h1": "Regularização de escola infantil, creche ou curso livre: o que muda e o que preparar",
+    "lead": "Instituições de ensino infantil e creches têm exigências bem mais rigorosas de segurança, higiene e educação do que cursos livres. Entenda a diferença antes de alugar o imóvel.",
+    "risco_nota": "Cursos livres (idiomas, reforço escolar, informática) seguem licenciamento comercial mais direto. Já escolas infantis e creches envolvem ensino regulado, exigindo também autorização da Secretaria/Conselho Municipal de Educação, vistoria rigorosa dos Bombeiros e da Vigilância Sanitária.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade no endereço verificando permissão para atividade educacional, fluxo de embarque/desembarque e acessibilidade.",
+      "Documentação do imóvel (Habite-se, IPTU, contrato de locação e metragem das salas de aula) — escolas infantis raramente passam sem Habite-se.",
+      "Para educação infantil/creche: protocolo de credenciamento e autorização de funcionamento junto à Secretaria ou Conselho Municipal de Educação.",
+      "Definição precisa dos CNAEs com o contador (educação infantil vs. ensino fundamental vs. cursos livres)."
+    ],
+    "checklist_especifico_titulo": "Bombeiros e Vigilância Sanitária em ambientes escolares",
+    "checklist_especifico": [
+      "AVCB/CLCB do Corpo de Bombeiros com atenção especial a rotas de fuga, guarda-corpos, proteção de escadas, extintores e lotação por sala.",
+      "Vigilância Sanitária: banheiros adaptados ao porte das crianças, fraldário higienizável, ventilação natural e limpeza documentada da caixa d'água.",
+      "Se houver cozinha/refeitório ou preparo de mamadeiras/lanches: cumprimento integral das normas sanitárias de alimentação (lactário, telas, ralos, controle de pragas e POPs).",
+      "Proteção de tomadas, cantos vivos, produtos de limpeza trancados fora do alcance e registro de higienização de brinquedos e colchonetes."
+    ],
+    "erros_comuns": [
+      "Alugar casa residencial antiga para montar escola infantil sem verificar antes se o imóvel consegue Habite-se comercial e acessibilidade.",
+      "Confundir regras de curso livre (sem vínculo com a Secretaria de Educação) com creche ou berçário.",
+      "Subestimar o prazo do projeto de prevenção contra incêndio (AVCB) em imóveis de dois pavimentos."
+    ],
+    "faqs": [
+      [
+        "Reforço escolar ou curso de idiomas precisa de autorização da Secretaria de Educação?",
+        "Em geral, cursos livres não exigem credenciamento na Secretaria de Educação, mas continuam sujeitos à viabilidade, alvará municipal e normas do Corpo de Bombeiros."
+      ],
+      [
+        "Toda creche precisa de Vigilância Sanitária?",
+        "Sim. O atendimento contínuo a crianças e o fornecimento ou manuseio de alimentação tornam o licenciamento sanitário essencial."
+      ],
+      [
+        "Como o Guia & Checklist Prático ajuda gestores escolares?",
+        "Ajuda a organizar toda a pasta documental do imóvel e o cronograma paralelo entre prefeitura, bombeiros e vigilância sanitária."
+      ]
+    ]
+  },
+  {
+    "slug": "lava-jato-estetica-automotiva",
+    "ramo": "Lava-Jato e Estética Automotiva",
+    "categoria": "Automotivo",
+    "title": "Licenciamento para Lava-Jato e Estética Automotiva: Checklist | Leite Soares Consultoria",
+    "meta_description": "Confira o checklist para regularizar lava-jato e estética automotiva: alvará, licença ambiental, caixa separadora de água e óleo e Bombeiros.",
+    "h1": "Como regularizar lava-jato e estética automotiva: ambiental, alvará e estrutura",
+    "lead": "O ponto mais sensível de um lava-jato não é o CNPJ, e sim o licenciamento ambiental e o destino da água com sabão, graxa e óleo. Conferir isso antes da obra evita embargos.",
+    "risco_nota": "A lavagem de veículos com água e produtos químicos gera efluentes que normalmente exigem estrutura de contenção (piso impermeável + caixa separadora de água e óleo) e licenciamento ou autorização ambiental municipal/estadual. Lavagem a seco tende a ter exigências hídricas menores, mas ainda requer regularização.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura validando se o zoneamento permite lavagem e estética automotiva no terreno/galpão.",
+      "Conferência de contrato de locação, IPTU e autorização do proprietário para obras civis (como instalação de caixa separadora).",
+      "Alinhamento dos CNAEs com o contador (lavagem, polimento, higienização interna, película automotiva).",
+      "Verificação de regras sobre uso de água (rede pública x poço artesiano — poço sem outorga gera multa pesada)."
+    ],
+    "checklist_especifico_titulo": "Meio Ambiente e Bombeiros no lava-jato",
+    "checklist_especifico": [
+      "Piso impermeável com canaletas de contenção direcionando toda a água da lavagem para caixa de areia e Caixa Separadora de Água e Óleo (CSAO).",
+      "Licenciamento Ambiental (ou declaração de dispensa/simplificado) junto ao órgão municipal ou estadual competente.",
+      "Comprovantes de limpeza periódica da caixa separadora e destinação correta da borra oleosa por empresa licenciada.",
+      "Armazenamento seguro e rotulado de produtos químicos (desengraxantes, ácidos, ceras, solventes) com FISPQ disponível.",
+      "Regularização no Corpo de Bombeiros (CLCB/AVCB) contemplando área coberta, compressores e produtos inflamáveis."
+    ],
+    "erros_comuns": [
+      "Deixar água com espuma e óleo escorrer para a sarjeta da rua ou galeria de águas pluviais.",
+      "Usar água de poço artesiano sem outorga do órgão estadual de recursos hídricos.",
+      "Montar lava-jato em terreno de esquina sem pavimentação impermeável, impossibilitando a licença ambiental."
+    ],
+    "faqs": [
+      [
+        "Estética automotiva que faz só lavagem a seco e polimento precisa de caixa separadora?",
+        "Se não houver geração de efluente líquido de lavagem, muitos órgãos ambientais simplificam ou dispensam a caixa separadora — mas é obrigatório confirmar a dispensa formalmente no órgão local."
+      ],
+      [
+        "Posso abrir lava-jato como MEI?",
+        "O CNAE de lavagem/polimento de veículos pode constar nas atividades permitidas, mas ser MEI não dispensa o cumprimento das normas ambientais nem de zoneamento."
+      ],
+      [
+        "O Guia & Checklist Prático substitui o projeto da caixa separadora?",
+        "Não. O guia organiza sua documentação e mostra as etapas de cada órgão; projetos técnicos ambientais exigem profissional habilitado quando solicitados."
+      ]
+    ]
+  },
+  {
+    "slug": "distribuidora-de-bebidas",
+    "ramo": "Distribuidora de Bebidas e Adega",
+    "categoria": "Alimentação",
+    "title": "Regularização de Distribuidora de Bebidas e Adega: Alvará e Licenças | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar distribuidora de bebidas, conveniência ou adega: viabilidade, horário, alvará, Bombeiros e Vigilância Sanitária.",
+    "h1": "Como regularizar distribuidora de bebidas e adega: o que checar antes de abrir",
+    "lead": "Distribuidoras de bebidas que funcionam à noite enfrentam fiscalização frequente de horário, ruído, alvará e venda de conveniência. Regularizar direito protege seu faturamento nos fins de semana.",
+    "risco_nota": "A exigência muda bastante entre uma distribuidora que apenas vende bebidas lacradas para viagem e uma adega/conveniência com consumo no local, música ou preparo de petiscos.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade no endereço verificando restrições de zoneamento, proximidade de escolas/igrejas (quando houver lei local) e horário noturno.",
+      "Definição exata com o contador dos CNAEs (comércio varejista de bebidas, conveniência, gelo, tabacaria ou bar) e Inscrição Estadual.",
+      "IPTU, contrato de locação e Habite-se conferidos com a área de loja e câmara fria/depósito.",
+      "Checagem da lei municipal de horário de funcionamento e de autorização para mesas/consumo na calçada."
+    ],
+    "checklist_especifico_titulo": "Bombeiros, Vigilância Sanitária e fiscalização de postura",
+    "checklist_especifico": [
+      "Corpo de Bombeiros (CLCB/AVCB): atenção ao empilhamento de fardos/caixas de papelão, carga elétrica de freezers/câmara fria e acesso livre aos extintores.",
+      "Vigilância Sanitária: bebidas, gelo e snacks sempre sobre estrados/prateleiras (longe do chão), controle rigoroso de validade e temperatura.",
+      "Se vender gelo, copões/drinks ou petiscos manipulados: atenção às exigências sanitárias de higiene, lavatório e origem do gelo.",
+      "Controle de ruído/som (lei do silêncio) e placa obrigatória sobre proibição de venda de bebidas alcoólicas a menores de 18 anos."
+    ],
+    "erros_comuns": [
+      "Tirar alvará apenas para venda de bebidas fechadas e transformar o local em bar com consumo e som alto à noite.",
+      "Ligar vários freezers e câmara fria em rede elétrica improvisada sem revisão de segurança.",
+      "Armazenar fardos de cerveja, água e refrigerante diretamente no chão úmido do depósito."
+    ],
+    "faqs": [
+      [
+        "Distribuidora de bebidas precisa de licença da Vigilância Sanitária?",
+        "Em grande parte das cidades, sim (ou cadastro sanitário simplificado), porque comercializa bebidas, água mineral e frequentemente gelo e conveniências."
+      ],
+      [
+        "Posso funcionar 24 horas ou de madrugada?",
+        "Depende do Código de Posturas do seu município e do que estiver autorizado no seu Alvará de Funcionamento. Funcionar fora do horário permitido gera multa e interdição."
+      ],
+      [
+        "O Guia serve para quem vai abrir adega pequena?",
+        "Sim. Os checklists em PDF ajudam você a conferir a documentação do imóvel, viabilidade, alvará, bombeiros e vigilância antes de investir no estoque."
+      ]
+    ]
+  },
+  {
+    "slug": "acougue-casa-de-carnes",
+    "ramo": "Açougue e Casa de Carnes",
+    "categoria": "Alimentação",
+    "title": "Regularização de Açougue e Casa de Carnes: VISA, Alvará e Boas Práticas | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar açougue ou boutique de carnes: alvará, Vigilância Sanitária, cadeia fria, origem animal e Bombeiros.",
+    "h1": "Como regularizar açougue e casa de carnes: documentos e exigências sanitárias",
+    "lead": "O comércio de carnes frescas exige controle rigoroso de temperatura, procedência inspecionada e higiene. Preparar a estrutura antes da vistoria evita perda de mercadoria e autuações.",
+    "risco_nota": "Açougues manipulam produtos de origem animal altamente perecíveis. A Vigilância Sanitária costuma fiscalizar com rigor a procedência (SIF, SIE ou SIM), a sala de desossa/manipulação climatizada e o armazenamento de resíduos orgânicos.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura confirmando permissão para comércio varejista de carnes no endereço.",
+      "CNPJ com CNAE de açougue (e eventual venda de temperos/carvão/assados) e Inscrição Estadual alinhados com o contador.",
+      "Contrato de locação, IPTU e Habite-se conferidos antes da instalação de câmara fria e balcões refrigerados.",
+      "Licenciamento do Corpo de Bombeiros (CLCB/AVCB) incluindo área de equipamentos elétricos e eventuais churrasqueiras/assadores."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária no açougue: itens mais fiscalizados",
+    "checklist_especifico": [
+      "Notas fiscais e selos de inspeção oficial (SIF, SIE ou SIM) comprovando a procedência legal de todas as carnes no estabelecimento.",
+      "Câmara fria, balcões refrigerados e sala de manipulação com controle e registro diário de temperatura conforme padrão sanitário.",
+      "Superfícies, bancadas e equipamentos (moedor, serra-fita, ganchos) em aço inox ou material lavável/atóxico — madeira crua costuma ser proibida.",
+      "Manual de Boas Práticas, POPs, dedetização válida, limpeza da caixa d'água, telas milimetradas e ralos sifonados com trava.",
+      "Armazenamento refrigerado ou adequado de ossos/sebo/aparas e destinação comprovada por coleta apropriada."
+    ],
+    "erros_comuns": [
+      "Vender carnes temperadas, linguiças artesanais ou espetinhos prontos sem verificar se a legislação sanitária local exige enquadramento específico para industrialização/manipulação.",
+      "Manter tábuas de madeira ou paredes sem revestimento lavável na área de corte.",
+      "Não guardar as notas fiscais de procedência das carnes disponíveis para conferência imediata na vistoria."
+    ],
+    "faqs": [
+      [
+        "Posso temperar carnes e fazer espetinhos no meu açougue?",
+        "A permissão para temperar, rechear ou embutir carnes no varejo varia conforme as normas sanitárias municipais e estaduais (muitos locais exigem sala climatizada, rotulagem e até registro específico). Confirme na Vigilância Sanitária local antes."
+      ],
+      [
+        "Açougue precisa de Responsável Técnico?",
+        "Depende do porte e do tipo de manipulação (venda simples vs. produção de embutidos/temperados) segundo a legislação local."
+      ],
+      [
+        "Como o Guia & Checklist Prático ajuda?",
+        "Organiza em PDF o checklist da pasta documental e das principais etapas junto à prefeitura, bombeiros e vigilância sanitária."
+      ]
+    ]
+  },
+  {
+    "slug": "sorveteria-acaiteria",
+    "ramo": "Sorveteria e Açaiteria",
+    "categoria": "Alimentação",
+    "title": "Regularização de Sorveteria e Açaiteria: Alvará e Vigilância Sanitária | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar sorveteria ou açaiteria: viabilidade, alvará, Vigilância Sanitária, self-service e controle térmico.",
+    "h1": "Regularização de sorveteria e açaiteria: o que organizar antes de abrir",
+    "lead": "Sorveterias e açaiterias lidam com cadeia de congelados e acompanhamentos expostos no self-service. Organizar a documentação e os cuidados de higiene evita exigências na vistoria.",
+    "risco_nota": "A exigência sanitária varia conforme você apenas revenda sorvetes/açaí de fábrica ou fabrique a própria massa no local (fabricação própria exige espaço isolado de produção, controle de água e boas práticas mais completas).",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na prefeitura para sorveteria/lanchonete antes de assinar o ponto comercial.",
+      "CNPJ/CCMEI ou Contrato Social com CNAEs coerentes (revenda, fabricação própria, delivery) e Inscrição Estadual quando aplicável.",
+      "Contrato de locação, IPTU e Habite-se conferidos com a área real da loja.",
+      "Licenciamento dos Bombeiros (CLCB/AVCB) revisando a rede elétrica para múltiplos freezers e máquinas de sorvete expresso."
+    ],
+    "checklist_especifico_titulo": "Vigilância Sanitária em sorveterias e açaiterias",
+    "checklist_especifico": [
+      "Freezers com termômetro visível, degelo/limpeza periódica documentada e controle rigoroso da temperatura de conservação.",
+      "No self-service de acompanhamentos: protetor salivar (vidro/acrílico), potes tampados/higienizados, pegadores individuais e controle de validade de caldas e frutas.",
+      "Higienização diária documentada de máquinas de sorvete expresso/milk-shake e boleadores mantidos de forma sanitária (evitando água parada contaminada).",
+      "Pia para higienização das mãos equipada, controle de pragas dentro do prazo, limpeza da caixa d'água e POPs básicos na pasta.",
+      "Frutas frescas higienizadas com procedimento padronizado e armazenadas sob refrigeração."
+    ],
+    "erros_comuns": [
+      "Deixar o boleador de sorvete mergulhado o dia inteiro em pote de água parada sem troca constante.",
+      "Expor frutas picadas, leite em pó e caldas no self-service sem proteção salivar e sem controle de validade.",
+      "Sobrecarregar tomadas comuns com vários freezers horizontais sem revisão elétrica."
+    ],
+    "faqs": [
+      [
+        "Açaiteria pequena só de delivery precisa de licença sanitária?",
+        "Sim, porque manipula e fraciona alimentos gelados e acompanhamentos perecíveis, estando sujeita às normas da Vigilância Sanitária do município."
+      ],
+      [
+        "Se eu só revender picolés e potes lacrados, o processo é mais simples?",
+        "Geralmente sim, pois elimina a etapa de manipulação aberta, mantendo o foco em armazenamento refrigerado, validade e alvará."
+      ],
+      [
+        "O Guia serve para sorveteria de bairro?",
+        "Sim. Ele entrega os checklists práticos em PDF para você organizar documentos do imóvel, viabilidade, alvará, bombeiros e vigilância sanitária."
+      ]
+    ]
+  },
+  {
+    "slug": "escritorio-servicos",
+    "ramo": "Escritório e Prestação de Serviços",
+    "categoria": "Comércio e Serviços",
+    "title": "Como Regularizar Escritório em Sala Comercial: Viabilidade e Alvará | Leite Soares Consultoria",
+    "meta_description": "Checklist prático para regularizar escritório de serviços em sala comercial: dispensa de alvará (baixo risco), viabilidade REDESIM e Bombeiros.",
+    "h1": "Como regularizar escritório de serviços em sala comercial sem perder tempo",
+    "lead": "Escritórios administrativos, consultorias, agências e prestadores de serviços costumam ter o caminho mais rápido de regularização — desde que o endereço e o enquadramento de risco sejam validados corretamente.",
+    "risco_nota": "Pela Lei da Liberdade Econômica, muitos escritórios sem atendimento massivo, sem estoque de mercadorias e sem risco sanitário/ambiental se enquadram em baixo risco e podem ter dispensa de alvará de funcionamento, conforme o CNAE e a norma municipal.",
+    "checklist_alvara": [
+      "Consulta de Viabilidade na REDESIM/Prefeitura confirmando o uso comercial da sala e se o seu CNAE possui dispensa de alvará (baixo risco).",
+      "CNPJ, Contrato Social/CCMEI e Inscrição Municipal (para emissão de Nota Fiscal de Serviços — NFS-e, configurada com o contador).",
+      "Contrato de locação comercial (ou contrato de coworking/endereço fiscal aceito pela prefeitura) e cópia do IPTU.",
+      "Confirmação se o edifício comercial já possui AVCB vigente do Corpo de Bombeiros ou se a sala exige CLCB próprio."
+    ],
+    "checklist_especifico_titulo": "Conferências práticas antes de assinar a sala comercial",
+    "checklist_especifico": [
+      "Verificar na convenção do condomínio se o recebimento de clientes e a colocação de placa na porta/recepção são permitidos.",
+      "Confirmar se a sala está regularizada como comercial no cadastro imobiliário (evitando bloqueio na Inscrição Municipal).",
+      "Se a atividade tiver conselho profissional (ex.: engenharia, arquitetura, psicologia, direito, contabilidade), checar o registro da empresa junto ao respectivo conselho.",
+      "Guardar em pasta digital todos os comprovantes de dispensa/licenciamento, Inscrição Municipal e certidões do imóvel."
+    ],
+    "erros_comuns": [
+      "Achar que 'dispensa de alvará' significa dispensar também a Consulta de Viabilidade ou a Inscrição Municipal para emitir nota fiscal.",
+      "Alugar sala em prédio com AVCB vencido e descobrir isso apenas quando a prefeitura trava o protocolo.",
+      "Usar endereço residencial ou de coworking sem confirmar antes se a prefeitura aceita aquele endereço para o seu CNAE."
+    ],
+    "faqs": [
+      [
+        "Escritório de baixo risco precisa pagar taxa anual de alvará?",
+        "Depende da legislação tributária do município. Mesmo quando há dispensa do ato de alvará pela Lei da Liberdade Econômica, algumas prefeituras cobram taxa de fiscalização ou exigem cadastro municipal ativo — confirme no portal da sua cidade."
+      ],
+      [
+        "Posso usar endereço de coworking para regularizar meu escritório?",
+        "Em muitos municípios sim, para prestação de serviços sem estoque físico, desde que o coworking emita contrato adequado e o endereço passe na Consulta de Viabilidade."
+      ],
+      [
+        "O Guia ajuda mesmo para empresas de serviços?",
+        "Sim. Ele ajuda você a validar o enquadramento de risco, checar os documentos do imóvel antes de assinar contrato e manter toda a documentação regularizada."
+      ]
+    ]
+  }
+]
