@@ -1,0 +1,84 @@
+name: Robô 1 — Motor Automático de SEO e Deploy
+
+on:
+  schedule:
+    - cron: '0 11 */2 * *'
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: 'Quantas novas páginas de nicho publicar agora (padrão: 5 | máximo: 20)'
+        required: false
+        default: '5'
+        type: string
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  gerar-e-salvar:
+    runs-on: ubuntu-latest
+    outputs:
+      has_new_urls: ${{ steps.run_bot.outputs.has_new_urls }}
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v6
+
+      - name: Executar Robô SEO (gera páginas, hub, sitemaps e pasta _site)
+        id: run_bot
+        run: |
+          BATCH="${{ github.event.inputs.batch_size }}"
+          if [ -z "$BATCH" ]; then
+            BATCH="5"
+          fi
+          python3 robo_seo.py --batch "$BATCH" --build-site _site
+
+      - name: Salvar novas páginas no repositório (se houver novidade)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(seo-bot): publica novo lote de páginas e atualiza sitemaps"
+            git push
+          else
+            echo "Nenhuma alteração nova para commitar."
+          fi
+
+      - name: Empacotar site para o GitHub Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publicar-pages:
+    needs: gerar-e-salvar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  notificar-buscadores:
+    needs: [gerar-e-salvar, publicar-pages]
+    if: needs.gerar-e-salvar.outputs.has_new_urls == 'true'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Baixar repositório atualizado
+        uses: actions/checkout@v6
+
+      - name: Aguardar propagação e notificar IndexNow
+        run: |
+          sleep 15
+          python3 robo_seo.py --notify-indexnow
